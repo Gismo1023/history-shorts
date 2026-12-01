@@ -4,22 +4,164 @@
   "audio": "audio/02_cleopatra.mp3",
   "duration": 26.0,
   "captions": [
-    {"start": 0.0,  "end": 4.0,  "lines": [["클레오파트라는", "gold"], ["피라미드보다", "white"], ["달 착륙", "blue"], ["에 더 가까운 사람", "white"]]},
-    {"start": 4.0,  "end": 8.0,  "lines": [["대피라미드 완공", "white"], ["기원전 2560년경", "gold"]]},
-    {"start": 8.0,  "end": 11.5, "lines": [["클레오파트라 사망", "white"], ["기원전 30년", "gold"]]},
-    {"start": 11.5, "end": 15.0, "lines": [["그 사이", "white"], ["무려 2,500년", "gold"]]},
-    {"start": 15.0, "end": 20.0, "lines": [["달 착륙까지는?", "white"], ["약 2,000년", "blue"]]},
-    {"start": 20.0, "end": 24.0, "lines": [["그녀에게도", "white"], ["피라미드는 이미", "white"], ["'고대 유적'", "gold"]]},
-    {"start": 24.0, "end": 26.0, "lines": [["그래서 이런 말이", "white"], ["나오는 겁니다", "gold"]]}
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "lines": [
+        [
+          "클레오파트라는",
+          "gold"
+        ],
+        [
+          "피라미드보다",
+          "white"
+        ],
+        [
+          [
+            "달 착륙",
+            "blue"
+          ],
+          [
+            "에 더",
+            "white"
+          ]
+        ],
+        [
+          "가까운 사람입니다",
+          "white"
+        ]
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "lines": [
+        [
+          "대피라미드 완공",
+          "white"
+        ],
+        [
+          "기원전 2560년경",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 11.5,
+      "lines": [
+        [
+          "클레오파트라 사망",
+          "white"
+        ],
+        [
+          "기원전 30년",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "start": 11.5,
+      "end": 15.0,
+      "lines": [
+        [
+          "그 사이",
+          "white"
+        ],
+        [
+          "무려 2,500년",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "lines": [
+        [
+          "달 착륙까지는?",
+          "white"
+        ],
+        [
+          "약 2,000년",
+          "blue"
+        ]
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "lines": [
+        [
+          "그녀에게도",
+          "white"
+        ],
+        [
+          "피라미드는 이미",
+          "white"
+        ],
+        [
+          "'고대 유적'",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "lines": [
+        [
+          "그래서 이런 말이",
+          "white"
+        ],
+        [
+          "나오는 겁니다",
+          "gold"
+        ]
+      ]
+    }
   ],
   "timeline": [
-    {"year": -2560, "label": "대피라미드",   "year_text": "BC 2560", "color": "gold", "icon": "pyr",  "at": 4.2},
-    {"year": -30,   "label": "클레오파트라", "year_text": "BC 30",   "color": "gold", "icon": "cleo", "at": 8.2},
-    {"year": 1969,  "label": "달 착륙",      "year_text": "1969",    "color": "blue", "icon": "moon", "at": 15.2}
+    {
+      "year": -2560,
+      "label": "대피라미드",
+      "year_text": "BC 2560",
+      "color": "gold",
+      "icon": "pyr",
+      "at": 4.2
+    },
+    {
+      "year": -30,
+      "label": "클레오파트라",
+      "year_text": "BC 30",
+      "color": "gold",
+      "icon": "cleo",
+      "at": 8.2
+    },
+    {
+      "year": 1969,
+      "label": "달 착륙",
+      "year_text": "1969",
+      "color": "blue",
+      "icon": "moon",
+      "at": 15.2
+    }
   ],
   "brackets": [
-    {"from": -2560, "to": -30,  "label": "약 2,500년", "color": "gold", "at": 11.6},
-    {"from": -30,   "to": 1969, "label": "약 2,000년", "color": "blue", "at": 15.8}
+    {
+      "from": -2560,
+      "to": -30,
+      "label": "약 2,500년",
+      "color": "gold",
+      "at": 11.6
+    },
+    {
+      "from": -30,
+      "to": 1969,
+      "label": "약 2,000년",
+      "color": "blue",
+      "at": 15.8
+    }
   ],
   "narration": [
     "클레오파트라는 피라미드보다 달 착륙과 더 가까운 시대를 살았습니다.",
@@ -31,5 +173,12 @@
     "그래서 이런 말이 나오는 겁니다."
   ],
   "caption_text": "이집트 문명이 얼마나 길었는지 감이 오시나요? 시간 감각이 무너지는 역사 사실, 더 알고 싶으면 팔로우",
-  "hashtags": ["#역사상식", "#클레오파트라", "#피라미드", "#세계사", "#시간착시", "#Shorts"]
+  "hashtags": [
+    "#역사상식",
+    "#클레오파트라",
+    "#피라미드",
+    "#세계사",
+    "#시간착시",
+    "#Shorts"
+  ]
 }
